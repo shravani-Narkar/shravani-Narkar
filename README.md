@@ -1,5 +1,5 @@
 <p align="center">   
-  <img src="./github_banner.png" 
+  <img src="./banner_for_github.png" 
     width="100%" 
     alt="Turning Ideas into Intelligent Solutions"> 
 </p>
