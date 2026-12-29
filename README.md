@@ -9,15 +9,13 @@
 </h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Artificial%20Intelligence-6C3FC5?style=flat-square" alt="Aspiring Artificial Intelligence Engineer"/>
-  <img src="https://img.shields.io/badge/Data%20Science-845EC2?style=flat-square" alt="Data Science Enthusiast"/>
-  <img src="https://img.shields.io/badge/Generative%20AI-00B8C4?style=flat-square" alt="Generative AI"/>
-  <img src="https://img.shields.io/badge/Always%20Learning-29213F?style=flat-square" alt="Always Learning"/>
+  <img src="https://img.shields.io/badge/Aspiring%20AI%20Engineer-6C3FC5?style=flat-square" alt="Aspiring AI Engineer"/>
+  <img src="https://img.shields.io/badge/Data%20Science%20Enthusiast-845EC2?style=flat-square" alt="Data Science Enthusiast"/>
 </p>
 
 <p align="center">   
   <i>
-    Turning Ideas into Intelligent Solutions.
+    ✨Turning Ideas into Intelligent Solutions.✨
   </i> 
 </p>
 
